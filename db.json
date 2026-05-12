@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "email": "john@example.com",
+      "password": "password123",
+      "fullName": "John Doe",
+      "avatar": "https://i.pravatar.cc/150?img=1",
+      "createdAt": "2026-02-17T10:00:00Z"
+    },
+    {
+      "username": "safa",
+      "email": "safayasmin567@gmail.com",
+      "password": "11111111",
+      "fullName": "yasmin",
+      "avatar": "https://i.pravatar.cc/150?u=safayasmin567@gmail.com",
+      "createdAt": "2026-05-10T08:50:27.358Z",
+      "id": "XvFA5sAMyuA"
+    },
+    {
+      "username": "safa ys",
+      "email": "safayasmin567@gmail.com",
+      "password": "safa200611",
+      "fullName": "yasmin",
+      "avatar": "https://i.pravatar.cc/150?u=safayasmin567@gmail.com",
+      "createdAt": "2026-05-10T08:51:50.278Z",
+      "id": "6bzMF74druA"
+    },
+    {
+      "username": "safa yss",
+      "email": "safayasmin567@gmail.com",
+      "password": "safa2006111",
+      "fullName": "yasmin",
+      "avatar": "https://i.pravatar.cc/150?u=safayasmin567@gmail.com",
+      "createdAt": "2026-05-10T08:54:14.014Z",
+      "id": "myfalNEzMFY"
+    },
+    {
+      "username": "yasmin",
+      "email": "safa123@gamil.com",
+      "password": "safa2000",
+      "fullName": "safa yasmin",
+      "avatar": "https://i.pravatar.cc/150?u=safa123@gamil.com",
+      "createdAt": "2026-05-11T12:36:36.900Z",
+      "id": "37HGtvnD1F4"
+    },
+    {
+      "username": "saa",
+      "email": "safayasmin567@gmail.com",
+      "password": "safa11111",
+      "fullName": "yas",
+      "avatar": "https://i.pravatar.cc/150?u=safayasmin567@gmail.com",
+      "createdAt": "2026-05-11T13:28:53.602Z",
+      "id": "aw6F1b8C2y4"
+    },
+    {
+      "username": "safoora",
+      "email": "safa111@gmail.com",
+      "password": "safa111",
+      "fullName": "safa fathima",
+      "avatar": "https://i.pravatar.cc/150?u=safa111@gmail.com",
+      "createdAt": "2026-05-11T15:13:58.183Z",
+      "id": "G_MOcCphS4Y"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
